@@ -1,0 +1,10 @@
+# KiCad backups
+*-backups/
+*.bak
+
+# KiCad cache
+fp-info-cache
+
+# Temporary files
+*.tmp
+*.lck
