@@ -5,9 +5,6 @@
 # KiCad cache
 fp-info-cache
 
-# Local settings
-*.kicad_prl
-
 # Temporary files
 *.tmp
 *.lck
